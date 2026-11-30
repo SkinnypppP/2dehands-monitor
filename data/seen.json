@@ -33944,6 +33944,12 @@
           "price_display": "Bieden vanaf € 175,00",
           "title": "Gitaar - Yamaha APX-SPL II",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2471709690-gitaar-yamaha-apx-spl-ii"
+        },
+        "m2471744660": {
+          "first_seen_at": "2026-11-30T03:41:41.144771+00:00",
+          "price_display": "Bieden vanaf € 110,00",
+          "title": "Richwood RD-12-BK",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2471744660-richwood-rd-12-bk"
         }
       }
     },
@@ -37183,6 +37189,24 @@
           "price_display": "€ 1,00",
           "title": "Niue. 2 Dollars 2020 1 oz Niue $2 NZD Silver Ron Weasley",
           "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/a169557959-niue-2-dollars-2020-1-oz-niue-2-nzd-silver-ron-weasley"
+        },
+        "a169564203": {
+          "first_seen_at": "2026-11-30T03:41:19.915010+00:00",
+          "price_display": "€ 10,00",
+          "title": "20 gram - Goud .999 - The Perth Mint - Verzegeld en met",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/a169564203-20-gram-goud-999-the-perth-mint-verzegeld-en-met"
+        },
+        "a169564204": {
+          "first_seen_at": "2026-11-30T03:41:19.915010+00:00",
+          "price_display": "€ 1,00",
+          "title": "1/100 oz - Goud .999 - Heimerle + Meule - 1/100 oz",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/a169564204-1-100-oz-goud-999-heimerle-meule-1-100-oz"
+        },
+        "a169564205": {
+          "first_seen_at": "2026-11-30T03:41:19.915010+00:00",
+          "price_display": "€ 25,00",
+          "title": "0,5 Gramm - Goud .999 - Valcambi - Verzegeld en met",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/a169564205-0-5-gramm-goud-999-valcambi-verzegeld-en-met"
         },
         "m2363338615": {
           "first_seen_at": "2026-07-27T08:26:16.210844+00:00",
@@ -50185,6 +50209,18 @@
           "price_display": "Bieden vanaf € 130,00",
           "title": "5 francs charle X 1826D",
           "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/m2471648688-5-francs-charle-x-1826d"
+        },
+        "m2471739504": {
+          "first_seen_at": "2026-11-30T03:41:19.915010+00:00",
+          "price_display": "€ 181,50",
+          "title": "#5 #Kilogram #Geiger #Koperbaren",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/m2471739504-5-kilogram-geiger-koperbaren"
+        },
+        "m2471758461": {
+          "first_seen_at": "2026-11-30T03:41:19.915010+00:00",
+          "price_display": "€ 810,00",
+          "title": "6 x 1gr. 99,99% puur goud Maple Leaf Maplegram",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/m2471758461-6-x-1gr-99-99-puur-goud-maple-leaf-maplegram"
         }
       }
     },
@@ -141785,6 +141821,12 @@
           "price_display": "Bieden vanaf € 800,00",
           "title": "Roeimachine concept 2 nieuwste model",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2471729999-roeimachine-concept-2-nieuwste-model"
+        },
+        "m2471745356": {
+          "first_seen_at": "2026-11-30T03:40:51.161544+00:00",
+          "price_display": "€ 40,00",
+          "title": "Fitnestoestel voor buikspieren",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2471745356-fitnestoestel-voor-buikspieren"
         }
       }
     },
@@ -174663,6 +174705,12 @@
           "price_display": "Bieden vanaf € 20,00",
           "title": "Kleine piano voor kinderen",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2471704389-kleine-piano-voor-kinderen"
+        },
+        "m2471743502": {
+          "first_seen_at": "2026-11-30T03:41:32.954304+00:00",
+          "price_display": "Bieden vanaf € 0,00",
+          "title": "YAMAHA PİANO CLP-745PE",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2471743502-yamaha-piano-clp-745pe"
         }
       }
     }
@@ -174670,7 +174718,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2026-11-29T22:32:34.607665+00:00",
+    "last_checked_at": "2026-11-30T03:41:55.651120+00:00",
     "outage_alert_sent": false
   }
 }
