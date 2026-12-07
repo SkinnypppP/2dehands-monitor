@@ -38348,6 +38348,12 @@
           "title": "1 kilogram - Koper - Artisancrafts / EDC (Zonder",
           "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/a169633540-1-kilogram-koper-artisancrafts-edc-zonder"
         },
+        "a169668003": {
+          "first_seen_at": "2026-12-07T04:05:17.522165+00:00",
+          "price_display": "€ 1,00",
+          "title": "Mexico. 1 Onza 2023 1 oz Mexican Libertad Emiliano Zapata",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/a169668003-mexico-1-onza-2023-1-oz-mexican-libertad-emiliano-zapata"
+        },
         "a169670725": {
           "first_seen_at": "2026-12-03T19:51:35.828821+00:00",
           "price_display": "€ 1,00",
@@ -38395,6 +38401,12 @@
           "price_display": "€ 1,00",
           "title": "0,5 Gramm - Goud .999 - Valcambi - Verzegeld (Zonder",
           "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/a169756822-0-5-gramm-goud-999-valcambi-verzegeld-zonder"
+        },
+        "a169789590": {
+          "first_seen_at": "2026-12-07T04:05:17.522165+00:00",
+          "price_display": "€ 50,00",
+          "title": "50 gram - Zilver .999 - Nadir Metal Rafineri - 50 gram -",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/a169789590-50-gram-zilver-999-nadir-metal-rafineri-50-gram"
         },
         "a169793337": {
           "first_seen_at": "2026-12-05T18:26:46.832432+00:00",
@@ -145235,6 +145247,12 @@
           "price_display": "Bieden vanaf € 649,00",
           "title": "Tacx Neo 2T Smart Trainer",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2474293640-tacx-neo-2t-smart-trainer"
+        },
+        "m2474388263": {
+          "first_seen_at": "2026-12-07T04:04:50.951517+00:00",
+          "price_display": "€ 875,00",
+          "title": "Body-Solid Olympic Benchpress (SFB349G)",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2474388263-body-solid-olympic-benchpress-sfb349g"
         }
       }
     },
@@ -179302,7 +179320,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2026-12-06T22:59:37.740535+00:00",
+    "last_checked_at": "2026-12-07T04:05:34.633949+00:00",
     "outage_alert_sent": false
   }
 }
