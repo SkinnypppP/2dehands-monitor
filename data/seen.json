@@ -36524,6 +36524,12 @@
           "price_display": "Zie omschrijving",
           "title": "Gezocht: Gibson j200",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2477791549-gezocht-gibson-j200"
+        },
+        "m2477824978": {
+          "first_seen_at": "2026-12-17T02:39:17.975008+00:00",
+          "price_display": "Bieden vanaf € 0,00",
+          "title": "akoestische gitaar vintage Egmond  Lucky 7 ,1950-1960",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2477824978-akoestische-gitaar-vintage-egmond-lucky-7-1950-1960"
         }
       }
     },
@@ -77364,6 +77370,12 @@
           "price_display": "Bieden vanaf € 100,00",
           "title": "Vélo elliptique",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessapparatuur/m2477820525-velo-elliptique"
+        },
+        "m2477821849": {
+          "first_seen_at": "2026-12-17T02:38:55.257998+00:00",
+          "price_display": "Bieden vanaf € 120,00",
+          "title": "Machine à musculation compact à charge guidée",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessapparatuur/m2477821849-machine-a-musculation-compact-a-charge-guidee"
         }
       }
     },
@@ -149081,6 +149093,12 @@
           "price_display": "€ 1.500,00",
           "title": "Flow fitness t3i loopband te koop - showroom",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2477742821-flow-fitness-t3i-loopband-te-koop-showroom"
+        },
+        "m2477826993": {
+          "first_seen_at": "2026-12-17T02:38:38.329420+00:00",
+          "price_display": "Bieden vanaf € 650,00",
+          "title": "Machine de musculation kettler",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2477826993-machine-de-musculation-kettler"
         }
       }
     },
@@ -184696,7 +184714,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2026-12-16T22:24:39.654899+00:00",
+    "last_checked_at": "2026-12-17T02:39:18.544760+00:00",
     "outage_alert_sent": false
   }
 }
