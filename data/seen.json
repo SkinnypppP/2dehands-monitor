@@ -77670,6 +77670,18 @@
           "price_display": "€ 75,00",
           "title": "VirtuFit HTR100 Hometrainer",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessapparatuur/m2478106549-virtufit-htr100-hometrainer"
+        },
+        "m2478136781": {
+          "first_seen_at": "2026-12-17T23:19:20.150897+00:00",
+          "price_display": "Bieden vanaf € 25,00",
+          "title": "Hometrainer te koop",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessapparatuur/m2478136781-hometrainer-te-koop"
+        },
+        "m2478143986": {
+          "first_seen_at": "2026-12-17T23:19:20.150897+00:00",
+          "price_display": "Bieden vanaf € 100,00",
+          "title": "Crosstrainer tunturi",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessapparatuur/m2478143986-crosstrainer-tunturi"
         }
       }
     },
@@ -149435,6 +149447,12 @@
           "price_display": "Bieden vanaf € 25,00",
           "title": "Pingpongtafel",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2478085621-pingpongtafel"
+        },
+        "m2478156303": {
+          "first_seen_at": "2026-12-17T23:18:57.354184+00:00",
+          "price_display": "€ 75,00",
+          "title": "Halters + gewichten",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2478156303-halters-gewichten"
         }
       }
     },
@@ -160570,6 +160588,18 @@
           "price_display": "€ 125,00",
           "title": "Babolat viper",
           "url": "https://www.2dehands.be/v/sport-en-fitness/padel/m2478080061-babolat-viper"
+        },
+        "m2478140791": {
+          "first_seen_at": "2026-12-17T23:19:07.962326+00:00",
+          "price_display": "€ 25,00",
+          "title": "K-Open H-5000 padelracket — 38 mm \nfout\n3",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/padel/m2478140791-k-open-h-5000-padelracket-38-mm-fout-3"
+        },
+        "m2478151028": {
+          "first_seen_at": "2026-12-17T23:19:07.962326+00:00",
+          "price_display": "€ 105,00",
+          "title": "Drop shot delta 3.0",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/padel/m2478151028-drop-shot-delta-3-0"
         }
       }
     },
@@ -185175,6 +185205,24 @@
           "price_display": "Bieden vanaf € 0,00",
           "title": "Buro",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2478113076-buro"
+        },
+        "m2478131942": {
+          "first_seen_at": "2026-12-17T23:19:37.749350+00:00",
+          "price_display": "€ 650,00",
+          "title": "Kawai-piano",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2478131942-kawai-piano"
+        },
+        "m2478149405": {
+          "first_seen_at": "2026-12-17T23:19:37.749350+00:00",
+          "price_display": "€ 349,00",
+          "title": "Buffetpiano",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2478149405-buffetpiano"
+        },
+        "m2478154667": {
+          "first_seen_at": "2026-12-17T23:19:37.749350+00:00",
+          "price_display": "Gratis",
+          "title": "Kwartvleugel piano J. Günther bruin",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2478154667-kwartvleugel-piano-j-gunther-bruin"
         }
       }
     }
@@ -185182,7 +185230,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2026-12-17T19:57:14.696906+00:00",
+    "last_checked_at": "2026-12-17T23:19:48.744068+00:00",
     "outage_alert_sent": false
   }
 }
