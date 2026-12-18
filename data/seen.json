@@ -36704,6 +36704,24 @@
           "price_display": "€ 75,00",
           "title": "Loog mini - Kinder gitaar",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2478118741-loog-mini-kinder-gitaar"
+        },
+        "m2478160703": {
+          "first_seen_at": "2026-12-18T02:30:28.172776+00:00",
+          "price_display": "Bieden vanaf € 70,00",
+          "title": "klassieke gitaar",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2478160703-klassieke-gitaar"
+        },
+        "m2478160981": {
+          "first_seen_at": "2026-12-18T02:30:28.172776+00:00",
+          "price_display": "Bieden vanaf € 70,00",
+          "title": "klassieke gitaar",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2478160981-klassieke-gitaar"
+        },
+        "m2478164334": {
+          "first_seen_at": "2026-12-18T02:30:28.172776+00:00",
+          "price_display": "Bieden vanaf € 70,00",
+          "title": "Kalssieke Gitaar",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2478164334-kalssieke-gitaar"
         }
       }
     },
@@ -185230,7 +185248,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2026-12-17T23:19:48.744068+00:00",
+    "last_checked_at": "2026-12-18T02:30:46.889708+00:00",
     "outage_alert_sent": false
   }
 }
