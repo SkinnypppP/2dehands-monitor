@@ -150461,6 +150461,12 @@
           "price_display": "€ 73,00",
           "title": "Home trainer (avec télécommande)",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2478791431-home-trainer-avec-telecommande"
+        },
+        "m2478805619": {
+          "first_seen_at": "2026-12-19T23:57:35.933828+00:00",
+          "price_display": "Bieden vanaf € 190,00",
+          "title": "Loopband tot 12 km/u",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2478805619-loopband-tot-12-km-u"
         }
       }
     },
@@ -186478,7 +186484,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2026-12-19T21:29:45.602856+00:00",
+    "last_checked_at": "2026-12-19T23:58:16.792837+00:00",
     "outage_alert_sent": false
   }
 }
