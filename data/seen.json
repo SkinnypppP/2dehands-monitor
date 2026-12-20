@@ -37358,6 +37358,30 @@
           "price_display": "€ 80,00",
           "title": "Electro - Akoestische Gitaar Harley Benton Nieuw .",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2479152016-electro-akoestische-gitaar-harley-benton-nieuw"
+        },
+        "m2479160923": {
+          "first_seen_at": "2026-12-20T22:46:33.740715+00:00",
+          "price_display": "€ 50,00",
+          "title": "Ibanez western gitaar",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2479160923-ibanez-western-gitaar"
+        },
+        "m2479163617": {
+          "first_seen_at": "2026-12-20T22:46:33.740715+00:00",
+          "price_display": "€ 4.895,00",
+          "title": "Concertgitaar Otto Vowinkel 1a 2015; nieuwe politoer!",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2479163617-concertgitaar-otto-vowinkel-1a-2015-nieuwe-politoer"
+        },
+        "m2479173039": {
+          "first_seen_at": "2026-12-20T22:46:33.740715+00:00",
+          "price_display": "€ 625,00",
+          "title": "Resonator Michael Messer blues 28 met koffer",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2479173039-resonator-michael-messer-blues-28-met-koffer"
+        },
+        "m2479188764": {
+          "first_seen_at": "2026-12-20T22:46:33.740715+00:00",
+          "price_display": "€ 175,00",
+          "title": "Recording King ROH-05 - Akoestische gitaar 000 model",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2479188764-recording-king-roh-05-akoestische-gitaar-000-model"
         }
       }
     },
@@ -79062,6 +79086,12 @@
           "price_display": "Bieden vanaf € 300,00",
           "title": "Crosstrainer Christopeit ECO 2000 — geen stopcontact nodig",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessapparatuur/m2479131695-crosstrainer-christopeit-eco-2000-geen-stopcontact-nodig"
+        },
+        "m2479153949": {
+          "first_seen_at": "2026-12-20T22:46:01.398922+00:00",
+          "price_display": "Bieden vanaf € 0,00",
+          "title": "Loopband Domyos TC-3 – opklapbaar",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessapparatuur/m2479153949-loopband-domyos-tc-3-opklapbaar"
         }
       }
     },
@@ -162238,6 +162268,12 @@
           "price_display": "Bieden vanaf € 60,00",
           "title": "Raquette Neuron Edge 2026",
           "url": "https://www.2dehands.be/v/sport-en-fitness/padel/m2479138905-raquette-neuron-edge-2026"
+        },
+        "m2479179520": {
+          "first_seen_at": "2026-12-20T22:45:52.206145+00:00",
+          "price_display": "€ 65,00",
+          "title": "Raquette de padel neuve carbone 3K noir",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/padel/m2479179520-raquette-de-padel-neuve-carbone-3k-noir"
         }
       }
     },
@@ -187137,6 +187173,18 @@
           "price_display": "Bieden vanaf € 1.250,00",
           "title": "Rombaux piano",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2479123482-rombaux-piano"
+        },
+        "m2479160964": {
+          "first_seen_at": "2026-12-20T22:46:22.517388+00:00",
+          "price_display": "€ 550,00",
+          "title": "Digitale piano",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2479160964-digitale-piano"
+        },
+        "m2479190459": {
+          "first_seen_at": "2026-12-20T22:46:22.517388+00:00",
+          "price_display": "Bieden vanaf € 0,00",
+          "title": "Yamaha NP 35 wit - keyboard met 76 toetsen + stand",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2479190459-yamaha-np-35-wit-keyboard-met-76-toetsen-stand"
         }
       }
     }
@@ -187144,7 +187192,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2026-12-20T19:31:35.296516+00:00",
+    "last_checked_at": "2026-12-20T22:46:37.450294+00:00",
     "outage_alert_sent": false
   }
 }
