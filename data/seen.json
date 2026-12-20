@@ -40880,6 +40880,24 @@
           "title": "2 gram - Goud .999 - Valcambi, Switzerland",
           "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/a170316853-2-gram-goud-999-valcambi-switzerland"
         },
+        "a170335143": {
+          "first_seen_at": "2026-12-20T03:53:32.629999+00:00",
+          "price_display": "€ 1,00",
+          "title": "5 gram - Goud .999 - The Perth Mint - Verzegeld en met",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/a170335143-5-gram-goud-999-the-perth-mint-verzegeld-en-met"
+        },
+        "a170335144": {
+          "first_seen_at": "2026-12-20T03:53:32.629999+00:00",
+          "price_display": "€ 1,00",
+          "title": "3 gram - Goud .999 - Heimerle + Meule - Verzegeld",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/a170335144-3-gram-goud-999-heimerle-meule-verzegeld"
+        },
+        "a170335145": {
+          "first_seen_at": "2026-12-20T03:53:32.629999+00:00",
+          "price_display": "€ 1,00",
+          "title": "50 gram - Goud .999 - C. Hafner - Verzegeld en met",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/a170335145-50-gram-goud-999-c-hafner-verzegeld-en-met"
+        },
         "m2363338615": {
           "first_seen_at": "2026-07-27T08:26:16.210844+00:00",
           "price_display": "Zie omschrijving",
@@ -150467,6 +150485,18 @@
           "price_display": "Bieden vanaf € 190,00",
           "title": "Loopband tot 12 km/u",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2478805619-loopband-tot-12-km-u"
+        },
+        "m2478817435": {
+          "first_seen_at": "2026-12-20T03:53:07.061255+00:00",
+          "price_display": "€ 20,00",
+          "title": "2 Barres Haltères + 6 Stop disques Domyos",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2478817435-2-barres-halteres-6-stop-disques-domyos"
+        },
+        "m2478817560": {
+          "first_seen_at": "2026-12-20T03:53:07.061255+00:00",
+          "price_display": "Bieden vanaf € 30,00",
+          "title": "Barre EZ Domyos",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2478817560-barre-ez-domyos"
         }
       }
     },
@@ -186484,7 +186514,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2026-12-19T23:58:16.792837+00:00",
+    "last_checked_at": "2026-12-20T03:53:48.903267+00:00",
     "outage_alert_sent": false
   }
 }
