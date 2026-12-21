@@ -37382,6 +37382,12 @@
           "price_display": "€ 175,00",
           "title": "Recording King ROH-05 - Akoestische gitaar 000 model",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2479188764-recording-king-roh-05-akoestische-gitaar-000-model"
+        },
+        "m2479194469": {
+          "first_seen_at": "2026-12-21T01:36:41.129215+00:00",
+          "price_display": "Bieden vanaf € 275,00",
+          "title": "Epiphone PR-7E in goede staat.",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2479194469-epiphone-pr-7e-in-goede-staat"
         }
       }
     },
@@ -80183,6 +80189,18 @@
           "price_display": "€ 550,00",
           "title": "Gymfit - Adjustable Bench",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/a169488083-gymfit-adjustable-bench"
+        },
+        "a169497474": {
+          "first_seen_at": "2026-12-21T01:35:55.121849+00:00",
+          "price_display": "€ 15,00",
+          "title": "Buikspiertrainer Optimum",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/a169497474-buikspiertrainer-optimum"
+        },
+        "a169497476": {
+          "first_seen_at": "2026-12-21T01:35:55.121849+00:00",
+          "price_display": "€ 150,00",
+          "title": "Multifunctioneel krachtstation – Home Gym",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/a169497476-multifunctioneel-krachtstation-home-gym"
         },
         "a169565982": {
           "first_seen_at": "2026-12-19T08:05:23.630974+00:00",
@@ -187185,6 +187203,12 @@
           "price_display": "Bieden vanaf € 0,00",
           "title": "Yamaha NP 35 wit - keyboard met 76 toetsen + stand",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2479190459-yamaha-np-35-wit-keyboard-met-76-toetsen-stand"
+        },
+        "m2479194058": {
+          "first_seen_at": "2026-12-21T01:36:32.265716+00:00",
+          "price_display": "Zie omschrijving",
+          "title": "Piano stemmen",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2479194058-piano-stemmen"
         }
       }
     }
@@ -187192,7 +187216,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2026-12-20T22:46:37.450294+00:00",
+    "last_checked_at": "2026-12-21T01:36:42.206016+00:00",
     "outage_alert_sent": false
   }
 }
