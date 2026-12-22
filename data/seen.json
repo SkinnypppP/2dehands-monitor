@@ -56233,6 +56233,18 @@
           "price_display": "Bieden vanaf € 0,00",
           "title": "Zeldzame 1 OZ zilver koala 2016 (gold plated) 100 stuks !!",
           "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/m2479498488-zeldzame-1-oz-zilver-koala-2016-gold-plated-100-stuks"
+        },
+        "m2479571332": {
+          "first_seen_at": "2026-12-22T04:12:25.587748+00:00",
+          "price_display": "€ 1.620,00",
+          "title": "12 x 1gr. 99,99% puur goud Maple Leaf Maplegram 2022",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/m2479571332-12-x-1gr-99-99-puur-goud-maple-leaf-maplegram-2022"
+        },
+        "m2479573538": {
+          "first_seen_at": "2026-12-22T04:12:25.587748+00:00",
+          "price_display": "Bieden vanaf € 0,00",
+          "title": "5x Heraeus Goudbaar 1 Gram 999.9 Puur Goud",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/m2479573538-5x-heraeus-goudbaar-1-gram-999-9-puur-goud"
         }
       }
     },
@@ -151685,6 +151697,24 @@
           "price_display": "Bieden vanaf € 20,00",
           "title": "Home trainer decathlon",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2479552072-home-trainer-decathlon"
+        },
+        "m2479569344": {
+          "first_seen_at": "2026-12-22T04:11:56.071082+00:00",
+          "price_display": "Zie omschrijving",
+          "title": "KettleBells Te Koop 24 24 16 kg",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2479569344-kettlebells-te-koop-24-24-16-kg"
+        },
+        "m2479573031": {
+          "first_seen_at": "2026-12-22T04:11:56.071082+00:00",
+          "price_display": "Bieden vanaf € 249,00",
+          "title": "Focus Fitness Jet 1.4 Wandel- en loopband",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2479573031-focus-fitness-jet-1-4-wandel-en-loopband"
+        },
+        "m2479573159": {
+          "first_seen_at": "2026-12-22T04:11:56.071082+00:00",
+          "price_display": "Bieden vanaf € 249,00",
+          "title": "Focus Fitness Jet 1.4 wandel- en loopband",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2479573159-focus-fitness-jet-1-4-wandel-en-loopband"
         }
       }
     },
@@ -188026,7 +188056,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2026-12-21T23:39:54.905273+00:00",
+    "last_checked_at": "2026-12-22T04:12:47.039466+00:00",
     "outage_alert_sent": false
   }
 }
