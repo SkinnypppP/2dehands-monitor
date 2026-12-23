@@ -41564,6 +41564,24 @@
           "title": "Zwitserland. 20 Francs 1927 B - Vreneli",
           "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/a170384431-zwitserland-20-francs-1927-b-vreneli"
         },
+        "a170397355": {
+          "first_seen_at": "2026-12-23T03:24:33.797929+00:00",
+          "price_display": "€ 1,00",
+          "title": "Verenigde Staten. 20 x 2026 1 oz American Titanium Eagle",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/a170397355-verenigde-staten-20-x-2026-1-oz-american-titanium-eagle"
+        },
+        "a170397358": {
+          "first_seen_at": "2026-12-23T03:24:33.797929+00:00",
+          "price_display": "€ 1,00",
+          "title": "Verenigde Staten. 20 x 2027 1 oz Titanium Lydian Lion Round",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/a170397358-verenigde-staten-20-x-2027-1-oz-titanium-lydian-lion-round"
+        },
+        "a170397359": {
+          "first_seen_at": "2026-12-23T03:24:33.797929+00:00",
+          "price_display": "€ 1,00",
+          "title": "Mexico. 1 Onza 2024 1 oz Mexican Libertad Praying Santa",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/a170397359-mexico-1-onza-2024-1-oz-mexican-libertad-praying-santa"
+        },
         "m2363338615": {
           "first_seen_at": "2026-07-27T08:26:16.210844+00:00",
           "price_display": "Zie omschrijving",
@@ -152429,6 +152447,12 @@
           "price_display": "€ 150,00",
           "title": "Fitnessbank",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2479882904-fitnessbank"
+        },
+        "m2479896403": {
+          "first_seen_at": "2026-12-23T03:24:02.890955+00:00",
+          "price_display": "Bieden vanaf € 45,00",
+          "title": "ZIPRO Core halterbank – weinig gebruikt",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2479896403-zipro-core-halterbank-weinig-gebruikt"
         }
       }
     },
@@ -188914,7 +188938,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2026-12-22T23:19:51.806598+00:00",
+    "last_checked_at": "2026-12-23T03:24:56.546177+00:00",
     "outage_alert_sent": false
   }
 }
