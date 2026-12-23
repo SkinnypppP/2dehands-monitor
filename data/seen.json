@@ -37928,6 +37928,18 @@
           "price_display": "Bieden vanaf € 0,00",
           "title": "Set van 2 vinylhouders 33 Tours vintage jaren 70 tijdschrift",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2480123268-set-van-2-vinylhouders-33-tours-vintage-jaren-70-tijdschrift"
+        },
+        "m2480155741": {
+          "first_seen_at": "2026-12-23T22:09:16.858886+00:00",
+          "price_display": "€ 15,00",
+          "title": "ukelele",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2480155741-ukelele"
+        },
+        "m2480181649": {
+          "first_seen_at": "2026-12-23T22:09:16.858886+00:00",
+          "price_display": "Bieden vanaf € 100,00",
+          "title": "Guitare acoustique",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2480181649-guitare-acoustique"
         }
       }
     },
@@ -56917,6 +56929,12 @@
           "price_display": "Bieden vanaf € 0,00",
           "title": "1 oz zilver cookislands bounty 2014",
           "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/m2480110896-1-oz-zilver-cookislands-bounty-2014"
+        },
+        "m2480142203": {
+          "first_seen_at": "2026-12-23T22:08:40.654859+00:00",
+          "price_display": "Bieden vanaf € 0,00",
+          "title": "Mexicaanse Zilveren Libertad 2022 – 2oz munt 999 Puur Zilver",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/m2480142203-mexicaanse-zilveren-libertad-2022-2oz-munt-999-puur-zilver"
         }
       }
     },
@@ -80466,6 +80484,18 @@
           "price_display": "€ 50,00",
           "title": "Fitnesstoestel",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessapparatuur/m2480115206-fitnesstoestel"
+        },
+        "m2480154584": {
+          "first_seen_at": "2026-12-23T22:08:25.831583+00:00",
+          "price_display": "Bieden vanaf € 350,00",
+          "title": "Crosstrainer Virtufit Iconsole",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessapparatuur/m2480154584-crosstrainer-virtufit-iconsole"
+        },
+        "m2480160428": {
+          "first_seen_at": "2026-12-23T22:08:25.831583+00:00",
+          "price_display": "€ 2.500,00",
+          "title": "Tapis de course professionnel",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessapparatuur/m2480160428-tapis-de-course-professionnel"
         }
       }
     },
@@ -187312,6 +187342,12 @@
           "title": "Digitale piano KAWAI ES8 Gen II",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2472477611-digitale-piano-kawai-es8-gen-ii"
         },
+        "m2472513189": {
+          "first_seen_at": "2026-12-23T22:09:02.105850+00:00",
+          "price_display": "Bieden vanaf € 0,00",
+          "title": "Digitale piano Roland",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2472513189-digitale-piano-roland"
+        },
         "m2472544033": {
           "first_seen_at": "2026-12-02T18:29:05.222262+00:00",
           "price_display": "Bieden vanaf € 50,00",
@@ -189417,6 +189453,18 @@
           "price_display": "Bieden vanaf € 50,00",
           "title": "piano zitbank",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2480123143-piano-zitbank"
+        },
+        "m2480166510": {
+          "first_seen_at": "2026-12-23T22:09:02.105850+00:00",
+          "price_display": "Gratis",
+          "title": "piano's gratis",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2480166510-piano-s-gratis"
+        },
+        "m2480177964": {
+          "first_seen_at": "2026-12-23T22:09:02.105850+00:00",
+          "price_display": "Bieden vanaf € 250,00",
+          "title": "elektrische piano",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2480177964-elektrische-piano"
         }
       }
     }
@@ -189424,7 +189472,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2026-12-23T17:34:11.762149+00:00",
+    "last_checked_at": "2026-12-23T22:09:21.761614+00:00",
     "outage_alert_sent": false
   }
 }
