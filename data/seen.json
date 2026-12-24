@@ -80496,6 +80496,12 @@
           "price_display": "€ 2.500,00",
           "title": "Tapis de course professionnel",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessapparatuur/m2480160428-tapis-de-course-professionnel"
+        },
+        "m2480201382": {
+          "first_seen_at": "2026-12-24T02:31:45.278212+00:00",
+          "price_display": "Bieden vanaf € 350,00",
+          "title": "MATRIX ICR50 Indoor Cycle",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessapparatuur/m2480201382-matrix-icr50-indoor-cycle"
         }
       }
     },
@@ -189472,7 +189478,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2026-12-23T22:09:21.761614+00:00",
+    "last_checked_at": "2026-12-24T02:32:12.497486+00:00",
     "outage_alert_sent": false
   }
 }
