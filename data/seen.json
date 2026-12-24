@@ -38042,6 +38042,30 @@
           "price_display": "Bieden vanaf € 1.050,00",
           "title": "Takamine EF340S-TT - prachtige akoustische gitaar - 2021",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2480395892-takamine-ef340s-tt-prachtige-akoustische-gitaar-2021"
+        },
+        "m2480405299": {
+          "first_seen_at": "2026-12-24T21:29:01.480323+00:00",
+          "price_display": "Bieden vanaf € 350,00",
+          "title": "Epiphone Hummingbird PRO studio electro akoestische gitaar",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2480405299-epiphone-hummingbird-pro-studio-electro-akoestische-gitaar"
+        },
+        "m2480411535": {
+          "first_seen_at": "2026-12-24T21:29:01.480323+00:00",
+          "price_display": "Bieden vanaf € 0,00",
+          "title": "Stagg C542",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2480411535-stagg-c542"
+        },
+        "m2480412808": {
+          "first_seen_at": "2026-12-24T21:29:01.480323+00:00",
+          "price_display": "Bieden vanaf € 50,00",
+          "title": "Guitare Acoustic",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2480412808-guitare-acoustic"
+        },
+        "m2480427452": {
+          "first_seen_at": "2026-12-24T21:29:01.480323+00:00",
+          "price_display": "Bieden vanaf € 0,00",
+          "title": "Gitaar (voor kinderen)",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2480427452-gitaar-voor-kinderen"
         }
       }
     },
@@ -80772,6 +80796,12 @@
           "price_display": "Bieden vanaf € 20,00",
           "title": "Nieuw fitnessmateriaal",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessapparatuur/m2480360664-nieuw-fitnessmateriaal"
+        },
+        "m2480421394": {
+          "first_seen_at": "2026-12-24T21:28:25.019077+00:00",
+          "price_display": "Bieden vanaf € 250,00",
+          "title": "HORIZON FITNESS loopband — Zeer goede staat",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessapparatuur/m2480421394-horizon-fitness-loopband-zeer-goede-staat"
         }
       }
     },
@@ -153113,6 +153143,12 @@
           "price_display": "Bieden vanaf € 895,00",
           "title": "WaterRower S4 – zwart hout – amper gebruikt",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2480362621-waterrower-s4-zwart-hout-amper-gebruikt"
+        },
+        "m2480402166": {
+          "first_seen_at": "2026-12-24T21:28:06.223845+00:00",
+          "price_display": "Bieden vanaf € 150,00",
+          "title": "oldschool olympische gewichten",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2480402166-oldschool-olympische-gewichten"
         }
       }
     },
@@ -189921,6 +189957,30 @@
           "price_display": "Bieden vanaf € 800,00",
           "title": "Erard piano",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2480366504-erard-piano"
+        },
+        "m2480404301": {
+          "first_seen_at": "2026-12-24T21:28:45.768158+00:00",
+          "price_display": "Bieden vanaf € 175,00",
+          "title": "Fazley FSP-500 W",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2480404301-fazley-fsp-500-w"
+        },
+        "m2480407356": {
+          "first_seen_at": "2026-12-24T21:28:45.768158+00:00",
+          "price_display": "Bieden vanaf € 175,00",
+          "title": "Fazley piano FSP 500",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2480407356-fazley-piano-fsp-500"
+        },
+        "m2480428877": {
+          "first_seen_at": "2026-12-24T21:28:45.768158+00:00",
+          "price_display": "Bieden vanaf € 0,00",
+          "title": "ROLI Piano Learn (Amper gebruikt)",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2480428877-roli-piano-learn-amper-gebruikt"
+        },
+        "m2480429229": {
+          "first_seen_at": "2026-12-24T21:28:45.768158+00:00",
+          "price_display": "Bieden vanaf € 0,00",
+          "title": "Roland HP 3800 piano",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2480429229-roland-hp-3800-piano"
         }
       }
     }
@@ -189928,7 +189988,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2026-12-24T16:36:47.547435+00:00",
+    "last_checked_at": "2026-12-24T21:29:09.009152+00:00",
     "outage_alert_sent": false
   }
 }
