@@ -153149,6 +153149,18 @@
           "price_display": "Bieden vanaf € 150,00",
           "title": "oldschool olympische gewichten",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2480402166-oldschool-olympische-gewichten"
+        },
+        "m2480451415": {
+          "first_seen_at": "2026-12-25T01:34:52.908390+00:00",
+          "price_display": "€ 50,00",
+          "title": "Halterschijf domyos 10kg x4",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2480451415-halterschijf-domyos-10kg-x4"
+        },
+        "m2480457928": {
+          "first_seen_at": "2026-12-25T01:34:52.908390+00:00",
+          "price_display": "Bieden vanaf € 25,00",
+          "title": "Dumbbell / halter – 2  5 kg + 2  2 kg – 14 kg totaal",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2480457928-dumbbell-halter-2-5-kg-2-2-kg-14-kg-totaal"
         }
       }
     },
@@ -189988,7 +190000,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2026-12-24T21:29:09.009152+00:00",
+    "last_checked_at": "2026-12-25T01:35:39.476406+00:00",
     "outage_alert_sent": false
   }
 }
