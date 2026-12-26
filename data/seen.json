@@ -38192,6 +38192,18 @@
           "price_display": "€ 300,00",
           "title": "Fender FR50 CE resonator",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2480709928-fender-fr50-ce-resonator"
+        },
+        "m2480737916": {
+          "first_seen_at": "2026-12-26T00:48:55.363017+00:00",
+          "price_display": "Bieden vanaf € 120,00",
+          "title": "Alvaro Nº 40 klassieke akoestische gitaar – Made in Spain",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2480737916-alvaro-n-40-klassieke-akoestische-gitaar-made-in-spain"
+        },
+        "m2480744126": {
+          "first_seen_at": "2026-12-26T00:48:55.363017+00:00",
+          "price_display": "€ 65,00",
+          "title": "Yamaha f310",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2480744126-yamaha-f310"
         }
       }
     },
@@ -57337,6 +57349,18 @@
           "price_display": "€ 15,00",
           "title": "lattafa Parfums  yara   van man 50ml",
           "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/m2480728528-lattafa-parfums-yara-van-man-50ml"
+        },
+        "m2480746884": {
+          "first_seen_at": "2026-12-26T00:48:34.360995+00:00",
+          "price_display": "€ 380,00",
+          "title": "10 francs or ceres",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/m2480746884-10-francs-or-ceres"
+        },
+        "m2480763829": {
+          "first_seen_at": "2026-12-26T00:48:34.360995+00:00",
+          "price_display": "€ 400,00",
+          "title": "6x1 oz zilver munten Britannia 2027 met doos",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/m2480763829-6x1-oz-zilver-munten-britannia-2027-met-doos"
         }
       }
     },
@@ -153503,6 +153527,12 @@
           "price_display": "€ 2.500,00",
           "title": "cybex leg extension/legcurl",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2480735906-cybex-leg-extension-legcurl"
+        },
+        "m2480751615": {
+          "first_seen_at": "2026-12-26T00:48:09.198632+00:00",
+          "price_display": "€ 20,00",
+          "title": "Set van 2 halters met gewichten - Zeer goede staat",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2480751615-set-van-2-halters-met-gewichten-zeer-goede-staat"
         }
       }
     },
@@ -190467,6 +190497,18 @@
           "price_display": "Bieden vanaf € 350,00",
           "title": "Donner DDP-80 digitale piano",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2480734529-donner-ddp-80-digitale-piano"
+        },
+        "m2480740586": {
+          "first_seen_at": "2026-12-26T00:48:43.880692+00:00",
+          "price_display": "Zie omschrijving",
+          "title": "URGENT PIANO TE KOOP",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2480740586-urgent-piano-te-koop"
+        },
+        "m2480748867": {
+          "first_seen_at": "2026-12-26T00:48:43.880692+00:00",
+          "price_display": "€ 650,00",
+          "title": "Heel mooie eetplaats, met groter en iets kleine vitrine  met",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2480748867-heel-mooie-eetplaats-met-groter-en-iets-kleine-vitrine-met"
         }
       }
     }
@@ -190474,7 +190516,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2026-12-25T20:53:24.040536+00:00",
+    "last_checked_at": "2026-12-26T00:48:56.763544+00:00",
     "outage_alert_sent": false
   }
 }
