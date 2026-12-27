@@ -38372,6 +38372,12 @@
           "price_display": "Bieden vanaf € 350,00",
           "title": "Spaanse Almansa-gitaar",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2481093288-spaanse-almansa-gitaar"
+        },
+        "m2481098546": {
+          "first_seen_at": "2026-12-27T01:38:55.968489+00:00",
+          "price_display": "€ 650,00",
+          "title": "TERADA FW620 akoestische gitaar",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2481098546-terada-fw620-akoestische-gitaar"
         }
       }
     },
@@ -57583,6 +57589,12 @@
           "price_display": "Bieden vanaf € 5,00",
           "title": "Verzorgingscadeauset",
           "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/m2481093009-verzorgingscadeauset"
+        },
+        "m2481097731": {
+          "first_seen_at": "2026-12-27T01:38:37.521156+00:00",
+          "price_display": "Bieden vanaf € 0,00",
+          "title": "1kg puur zilver",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/m2481097731-1kg-puur-zilver"
         }
       }
     },
@@ -153774,6 +153786,12 @@
           "title": "oldschool olympische gewichten",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2480402166-oldschool-olympische-gewichten"
         },
+        "m2480415373": {
+          "first_seen_at": "2026-12-27T01:38:08.196392+00:00",
+          "price_display": "Bieden vanaf € 55.000,00",
+          "title": "Matériel TECHNOGYM Pure Strenght - Salle de sport  Home Gym",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2480415373-materiel-technogym-pure-strenght-salle-de-sport-home-gym"
+        },
         "m2480451415": {
           "first_seen_at": "2026-12-25T01:34:52.908390+00:00",
           "price_display": "€ 50,00",
@@ -154067,6 +154085,24 @@
           "price_display": "Bieden vanaf € 70,00",
           "title": "EZ curl bar halterstang",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2481093201-ez-curl-bar-halterstang"
+        },
+        "m2481098698": {
+          "first_seen_at": "2026-12-27T01:38:08.196392+00:00",
+          "price_display": "Bieden vanaf € 180,00",
+          "title": "loopband",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2481098698-loopband"
+        },
+        "m2481098717": {
+          "first_seen_at": "2026-12-27T01:38:08.196392+00:00",
+          "price_display": "Zie omschrijving",
+          "title": "halterschijven 30mm",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2481098717-halterschijven-30mm"
+        },
+        "m2481101281": {
+          "first_seen_at": "2026-12-27T01:38:08.196392+00:00",
+          "price_display": "Bieden vanaf € 10,00",
+          "title": "stoelfiets",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2481101281-stoelfiets"
         }
       }
     },
@@ -191391,6 +191427,12 @@
           "price_display": "Bieden vanaf € 40,00",
           "title": "Kawai F350 pedaal + Kawai HML-1 stand",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2481096465-kawai-f350-pedaal-kawai-hml-1-stand"
+        },
+        "m2481100252": {
+          "first_seen_at": "2026-12-27T01:38:45.794580+00:00",
+          "price_display": "Bieden vanaf € 70,00",
+          "title": "Banquette de piano réglable en hauteur – assise rouge",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2481100252-banquette-de-piano-reglable-en-hauteur-assise-rouge"
         }
       }
     }
@@ -191398,7 +191440,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2026-12-26T22:17:38.602130+00:00",
+    "last_checked_at": "2026-12-27T01:38:56.668708+00:00",
     "outage_alert_sent": false
   }
 }
