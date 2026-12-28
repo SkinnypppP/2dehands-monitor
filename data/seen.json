@@ -81876,6 +81876,12 @@
           "price_display": "Bieden vanaf € 699,00",
           "title": "Cardiotraining en krachtapparatuur",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessapparatuur/m2481480770-cardiotraining-en-krachtapparatuur"
+        },
+        "m2481495654": {
+          "first_seen_at": "2026-12-28T02:36:24.684457+00:00",
+          "price_display": "Bieden vanaf € 500,00",
+          "title": "Tapis de course",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessapparatuur/m2481495654-tapis-de-course"
         }
       }
     },
@@ -154655,6 +154661,12 @@
           "price_display": "€ 800,00",
           "title": "Technogym professionele crosstrainer synchro forma",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2481486025-technogym-professionele-crosstrainer-synchro-forma"
+        },
+        "m2481494299": {
+          "first_seen_at": "2026-12-28T02:36:06.516391+00:00",
+          "price_display": "Bieden vanaf € 299,00",
+          "title": "Adjustable bench/ halterbank inclusief hexa dumbells! NIEUW!",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2481494299-adjustable-bench-halterbank-inclusief-hexa-dumbells-nieuw"
         }
       }
     },
@@ -192171,6 +192183,18 @@
           "price_display": "Bieden vanaf € 350,00",
           "title": "Piano",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2481483276-piano"
+        },
+        "m2481511985": {
+          "first_seen_at": "2026-12-28T02:36:40.923284+00:00",
+          "price_display": "Bieden vanaf € 3.975,00",
+          "title": "Te koop vleugel yamaha",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2481511985-te-koop-vleugel-yamaha"
+        },
+        "m2481512702": {
+          "first_seen_at": "2026-12-28T02:36:40.923284+00:00",
+          "price_display": "Bieden vanaf € 100,00",
+          "title": "Antieke rechtopstaande piano L. De Smet (Brussel)",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2481512702-antieke-rechtopstaande-piano-l-de-smet-brussel"
         }
       }
     }
@@ -192178,7 +192202,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2026-12-27T22:55:44.341104+00:00",
+    "last_checked_at": "2026-12-28T02:36:52.103053+00:00",
     "outage_alert_sent": false
   }
 }
