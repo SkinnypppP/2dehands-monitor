@@ -2421,6 +2421,12 @@
           "title": "Epiphone - by GIBSON SG Les Paul Custom HHH KOREA 2004 - -",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/a170452566-epiphone-by-gibson-sg-les-paul-custom-hhh-korea-2004"
         },
+        "a170458320": {
+          "first_seen_at": "2026-12-30T06:50:32.529419+00:00",
+          "price_display": "€ 315,00",
+          "title": "Sire Marcus Miller - V5 Vintage White - - Elektrische",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/a170458320-sire-marcus-miller-v5-vintage-white-elektrische"
+        },
         "a170459150": {
           "first_seen_at": "2026-12-29T11:28:31.003540+00:00",
           "price_display": "€ 95,00",
@@ -2456,6 +2462,12 @@
           "price_display": "€ 1.400,00",
           "title": "Gibson - SG Custom HHH 1970 - Walnut Gold - - Elektrische",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/a170576658-gibson-sg-custom-hhh-1970-walnut-gold-elektrische"
+        },
+        "a170576850": {
+          "first_seen_at": "2026-12-30T06:50:32.529419+00:00",
+          "price_display": "€ 1.000,00",
+          "title": "Heritage - H575 SSB - - Archtopgitaar - Verenigde Staten -",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/a170576850-heritage-h575-ssb-archtopgitaar-verenigde-staten"
         },
         "m2171352659": {
           "first_seen_at": "2026-08-05T08:49:59.571086+00:00",
@@ -58387,6 +58399,12 @@
           "price_display": "€ 125,00",
           "title": "1 Écu Lodewijk XV \"Vieille Tête\" (1772 T – Nantes) – Zilver",
           "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/m2482270583-1-ecu-lodewijk-xv-vieille-tete-1772-t-nantes-zilver"
+        },
+        "m2482322708": {
+          "first_seen_at": "2026-12-30T06:50:12.104860+00:00",
+          "price_display": "Bieden vanaf € 0,00",
+          "title": "Moinette",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/m2482322708-moinette"
         }
       }
     },
@@ -82693,6 +82711,12 @@
           "title": "Pull up Tower - Decathlon training station 900",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessapparatuur/m2482141095-pull-up-tower-decathlon-training-station-900"
         },
+        "m2482161637": {
+          "first_seen_at": "2026-12-30T06:50:02.743889+00:00",
+          "price_display": "Bieden vanaf € 275,00",
+          "title": "Pivot hip thrust",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessapparatuur/m2482161637-pivot-hip-thrust"
+        },
         "m2482171619": {
           "first_seen_at": "2026-12-29T19:00:07.862221+00:00",
           "price_display": "€ 130,00",
@@ -83928,6 +83952,12 @@
           "title": "Hyper Extension - Tunturi",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/a169852798-hyper-extension-tunturi"
         },
+        "a169885368": {
+          "first_seen_at": "2026-12-30T06:49:38.829620+00:00",
+          "price_display": "€ 1.250,00",
+          "title": "Loopbanden - Technogym - Impulse - True - Teca - Stex -",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/a169885368-loopbanden-technogym-impulse-true-teca-stex"
+        },
         "a169946812": {
           "first_seen_at": "2026-12-27T07:45:25.892489+00:00",
           "price_display": "€ 745,00",
@@ -83975,6 +84005,12 @@
           "price_display": "€ 1.150,00",
           "title": "Gym80 - Single Pulley",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/a170144931-gym80-single-pulley"
+        },
+        "a170144935": {
+          "first_seen_at": "2026-12-30T06:49:38.829620+00:00",
+          "price_display": "€ 950,00",
+          "title": "Life Fitness - Cable Motion Total Leg",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/a170144935-life-fitness-cable-motion-total-leg"
         },
         "a170144937": {
           "first_seen_at": "2026-12-25T08:02:49.213172+00:00",
@@ -155681,6 +155717,12 @@
           "price_display": "Bieden vanaf € 620,00",
           "title": "Bellicon trampoline",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2482281591-bellicon-trampoline"
+        },
+        "m2482307171": {
+          "first_seen_at": "2026-12-30T06:49:38.829620+00:00",
+          "price_display": "€ 100,00",
+          "title": "Loopband",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2482307171-loopband"
         }
       }
     },
@@ -193552,7 +193594,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2026-12-30T00:19:35.172880+00:00",
+    "last_checked_at": "2026-12-30T06:50:34.786002+00:00",
     "outage_alert_sent": false
   }
 }
