@@ -39080,6 +39080,12 @@
           "price_display": "Bieden vanaf € 80,00",
           "title": "Richwood RD-12-BK gitaar",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2482668216-richwood-rd-12-bk-gitaar"
+        },
+        "m2482686735": {
+          "first_seen_at": "2026-12-31T01:29:04.364565+00:00",
+          "price_display": "Bieden vanaf € 120,00",
+          "title": "Aria AW-70 akoestische westerngitaar (dreadnought-model).",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2482686735-aria-aw-70-akoestische-westerngitaar-dreadnought-model"
         }
       }
     },
@@ -83154,6 +83160,12 @@
           "price_display": "€ 250,00",
           "title": "Loopband Domyos T540B - 16 km/u - inklapbaar",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessapparatuur/m2482666384-loopband-domyos-t540b-16-km-u-inklapbaar"
+        },
+        "m2482699244": {
+          "first_seen_at": "2026-12-31T01:28:39.860759+00:00",
+          "price_display": "Bieden vanaf € 300,00",
+          "title": "Vélo semi allongé Darwin RB40",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessapparatuur/m2482699244-velo-semi-allonge-darwin-rb40"
         }
       }
     },
@@ -156114,6 +156126,12 @@
           "title": "ATX PRX-710 power rack met lat pulley, jammer arms en halter",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2482437155-atx-prx-710-power-rack-met-lat-pulley-jammer-arms-en-halter"
         },
+        "m2482437726": {
+          "first_seen_at": "2026-12-31T01:28:18.760157+00:00",
+          "price_display": "Bieden vanaf € 0,00",
+          "title": "Fitnessbank ( corength)",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2482437726-fitnessbank-corength"
+        },
         "m2482467344": {
           "first_seen_at": "2026-12-30T14:44:42.842084+00:00",
           "price_display": "€ 600,00",
@@ -156179,6 +156197,12 @@
           "price_display": "Bieden vanaf € 499,00",
           "title": "Bodybuilding set Hop-Sport Premium 135kg met bank",
           "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2482623977-bodybuilding-set-hop-sport-premium-135kg-met-bank"
+        },
+        "m2482705242": {
+          "first_seen_at": "2026-12-31T01:28:18.760157+00:00",
+          "price_display": "Bieden vanaf € 0,00",
+          "title": "Zoek gietijzeren halterschijven 28 mm (10 kg) /20",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/fitnessmaterialen/m2482705242-zoek-gietijzeren-halterschijven-28-mm-10-kg-20"
         }
       }
     },
@@ -168316,6 +168340,30 @@
           "price_display": "Bieden vanaf € 120,00",
           "title": "NOX AT10 Genius",
           "url": "https://www.2dehands.be/v/sport-en-fitness/padel/m2482651580-nox-at10-genius"
+        },
+        "m2482675639": {
+          "first_seen_at": "2026-12-31T01:28:28.096293+00:00",
+          "price_display": "Bieden vanaf € 50,00",
+          "title": "raquette padel bullpadel",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/padel/m2482675639-raquette-padel-bullpadel"
+        },
+        "m2482676106": {
+          "first_seen_at": "2026-12-31T01:28:28.096293+00:00",
+          "price_display": "Bieden vanaf € 55,00",
+          "title": "raquette padel Wilson",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/padel/m2482676106-raquette-padel-wilson"
+        },
+        "m2482681636": {
+          "first_seen_at": "2026-12-31T01:28:28.096293+00:00",
+          "price_display": "Bieden vanaf € 135,00",
+          "title": "Osaka vision pro control NIEUW",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/padel/m2482681636-osaka-vision-pro-control-nieuw"
+        },
+        "m2482691912": {
+          "first_seen_at": "2026-12-31T01:28:28.096293+00:00",
+          "price_display": "Bieden vanaf € 20,00",
+          "title": "Padel-43 schoenen",
+          "url": "https://www.2dehands.be/v/sport-en-fitness/padel/m2482691912-padel-43-schoenen"
         }
       }
     },
@@ -194271,6 +194319,12 @@
           "price_display": "Bieden vanaf € 120,00",
           "title": "Digitale piano Roland HP7e",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2482640499-digitale-piano-roland-hp7e"
+        },
+        "m2482680322": {
+          "first_seen_at": "2026-12-31T01:28:57.514425+00:00",
+          "price_display": "Gratis",
+          "title": "Buffetpiano Gustave Dopere",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2482680322-buffetpiano-gustave-dopere"
         }
       }
     }
@@ -194278,7 +194332,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2026-12-30T20:59:20.608692+00:00",
+    "last_checked_at": "2026-12-31T01:29:05.020853+00:00",
     "outage_alert_sent": false
   }
 }
