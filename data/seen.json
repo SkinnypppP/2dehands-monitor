@@ -39206,6 +39206,12 @@
           "price_display": "€ 1.600,00",
           "title": "Martin & Co OM USA SWOMGT akoestische gitaar",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2482954504-martin-co-om-usa-swomgt-akoestische-gitaar"
+        },
+        "m2482991133": {
+          "first_seen_at": "2027-01-01T02:43:02.762191+00:00",
+          "price_display": "Bieden vanaf € 70,00",
+          "title": "Richwood RD-12-BK",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/snaarinstrumenten-gitaren-akoestisch/m2482991133-richwood-rd-12-bk"
         }
       }
     },
@@ -194776,7 +194782,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2026-12-31T22:10:52.883744+00:00",
+    "last_checked_at": "2027-01-01T02:43:04.084013+00:00",
     "outage_alert_sent": false
   }
 }
