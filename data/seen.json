@@ -43292,6 +43292,24 @@
           "title": "1 Oz (31.1g) Silver Bar PAMP Suisse Lady Fortuna - .999",
           "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/a170754699-1-oz-31-1g-silver-bar-pamp-suisse-lady-fortuna-999"
         },
+        "a170772098": {
+          "first_seen_at": "2027-01-02T04:31:08.832981+00:00",
+          "price_display": "€ 1,00",
+          "title": "10 gram - Goud .999 - PAMP - Verzegeld en met certificaat",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/a170772098-10-gram-goud-999-pamp-verzegeld-en-met-certificaat"
+        },
+        "a170772099": {
+          "first_seen_at": "2027-01-02T04:31:08.832981+00:00",
+          "price_display": "€ 1,00",
+          "title": "1 Troy Ounce - Goud .916 - Goldmünze Krügerrand Random Years",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/a170772099-1-troy-ounce-goud-916-goldmunze-krugerrand-random-years"
+        },
+        "a170772103": {
+          "first_seen_at": "2027-01-02T04:31:08.832981+00:00",
+          "price_display": "€ 1,00",
+          "title": "20 gram - Goud .999 - Heimerle + Meule - Verzegeld",
+          "url": "https://www.2dehands.be/v/postzegels-en-munten/edelmetalen-en-baren/a170772103-20-gram-goud-999-heimerle-meule-verzegeld"
+        },
         "m2363338615": {
           "first_seen_at": "2026-07-27T08:26:16.210844+00:00",
           "price_display": "Zie omschrijving",
@@ -195369,6 +195387,12 @@
           "price_display": "Bieden vanaf € 990,00",
           "title": "Piano droit Zimmermann Frères S.A. - authentique",
           "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2483271814-piano-droit-zimmermann-freres-s-a-authentique"
+        },
+        "m2483311724": {
+          "first_seen_at": "2027-01-02T04:31:21.015514+00:00",
+          "price_display": "Bieden vanaf € 1.400,00",
+          "title": "Piano Kawai ES 920",
+          "url": "https://www.2dehands.be/v/muziek-en-instrumenten/piano-s/m2483311724-piano-kawai-es-920"
         }
       }
     }
@@ -195376,7 +195400,7 @@
   "monitor_state": {
     "consecutive_failed_cycles": 0,
     "first_failure_at": "2026-08-09T09:24:35.462168+00:00",
-    "last_checked_at": "2027-01-01T23:52:37.873390+00:00",
+    "last_checked_at": "2027-01-02T04:31:32.098192+00:00",
     "outage_alert_sent": false
   }
 }
